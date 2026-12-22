@@ -1,4 +1,5 @@
 The excel file contains detailed results about: 
+
     Barrier Products (Price, Delta, Gamma, Expected P&L, Downside Risk, Standard Deviation of P&L)
     
     Partial Barrier Products (Price, Delta, Gamma, Theta, Expected P&L,...)
